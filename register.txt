@@ -42,7 +42,34 @@ Short, relatively uniform paragraphs.
 Predominantly linear syntax, limited hypotaxis, restrained tone.
 
 
-3. PAPER
+3. NOTE
+
+OBJECTIVE: Publish a self-contained scientific contribution whose central idea is complete and worth communicating but does not require the scope or apparatus of a full paper.
+INPUT: kernel, report where available, relevant literature, evidence, and note scaffolding.
+OUTPUT: Research note, typically shorter and narrower than a paper, with sufficient technical support to make the contribution inspectable and citable.
+
+STRUCTURE:
+One hierarchical level by default.
+Organize around one principal claim or tightly coupled claim set.
+Include only the formalism, evidence, literature, and qualifications needed for that claim.
+Do not expand merely to approximate paper length.
+
+FLOW:
+State the contribution early.
+Establish context, precedence, and scope with minimal delay.
+Develop the conceptual argument and necessary technical support together.
+End when the claim is established; omit paper-scale extensions, robustness catalogues, and ancillary applications unless required.
+
+REGISTER:
+Scientific voice with modest personal inflection.
+More selective and argumentative than REPORT, more compressed than PAPER.
+Medium-length sentences with controlled variation.
+Short-to-medium paragraphs.
+Explicit about novelty, evidence, and limits without repetitive caveat.
+Suitable as an intended publication endpoint, not merely an intermediate draft.
+
+
+4. PAPER
 
 OBJECTIVE: Communicate scientific contribution through a clear conceptual argument supported by rigorous technical treatment.
 INPUT: kernel, report, relevant literature, and paper scaffolding.
@@ -69,7 +96,7 @@ Conceptually rich, explicit, authoritative but qualified.
 Restrained wit, occasional parentheticals, recognizable authorial voice.
 
 
-4. BOOK
+5. BOOK
 
 OBJECTIVE: Integrate one or more individual contributions into coherent, sustained intellectual narrative.
 INPUT: kernels, reports, papers, book guideline.

@@ -1,4 +1,4 @@
-# Register: Class-D prediction pipeline
+# CATHODE RAY: Class-D prediction pipeline
 
 This repository reproduces the complete speculative D300 roll-call experiment:
 

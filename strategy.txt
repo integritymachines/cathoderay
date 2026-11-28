@@ -1,0 +1,30 @@
+Cathode Ray — Strategy
+v0.1 | 2026-11-28 | GPT-6.2
+Status: ON HOLD — strategy A approved, no resumption authorized.
+
+AMBITION
+Develop the engine behind register: a controlled basis for modelling and evaluating intellectual and representational registers.
+
+RATIONALE
+Explicit, inspectable models of conceptual distinctions and author-level predictions can support register construction and testing. Speculative hypotheses must remain distinct from measured corpus evidence.
+
+SCOPE
+Register-related research and its computational engine. The documented Class-D D300 prediction experiment is one component, not the project ambition in its entirety. Direct 10D conversion was excluded from that experiment. The wider engine design remains to be specified.
+
+APPROACH
+Preserve existing experimental inputs, outputs, validation and provenance during the hold. On authorized resumption, recover the broader research specification and reconcile the engine with register requirements. Use frozen inputs, blind prediction and clearly labeled speculative completion for experiments where applicable.
+
+ACTORS, ROLES, AUTHORITIES (ARA)
+A determines resumption, scope and admission. Proposed on resumption: H coordinates; B researches and constructs; R independently controls evidence, provenance and reproducibility; S prepares authorized outputs.
+
+STOCKS, FLOWS, TRANSFORMATIONS (SFT)
+Stocks: register specification, author manifest, conceptual lexicon, background templates, prediction panels and validation records. Flows on resumption: evidence and hypotheses to controlled models to evaluation and register support. Transformations: conceptual representation, prediction, validation and controlled synthesis.
+
+PRINCIPLES
+Distinguish corpus measurements from speculative hypotheses. Preserve blindness, lineage, confidence and abstention labels. No automatic transfer of experimental findings into the canonical register.
+
+CONSTRAINTS
+Project on hold; no new execution without A authorization. Preserve the existing D300 experiment and its reproducibility conditions. Do not infer the full register engine from this experiment alone.
+
+ENDPOINT
+Present endpoint: preserved, inspectable project state during the hold. On resumption: an engine that supports register construction and evaluation against explicit criteria; detailed acceptance conditions require A specification.

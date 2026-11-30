@@ -133,6 +133,18 @@ Frank Harary: precision and structural economy.
 Chris Alexander: patterns, connections, generative explanations.
 Ed Hutchins: situated reasoning, concrete mechanisms.
 
+
+ANAGRAM: OFF | ON (default OFF).
+When ON, apply a final editorial pass introducing sparse, argument-driven stylistic spikes without changing the prevailing REGISTER.
+CADENCE: abrupt compression after sustained reasoning.
+SCALE: concrete mechanisms amid abstraction.
+ROUTE: brief illuminating interdisciplinary detours.
+TEMPERATURE: justified judgment, dry wit, restrained irreverence.
+TEXTURE: varied syntax, parentheses, imagery, and paragraph shape.
+RESOLUTION: preserve genuine asymmetry and unresolved tensions.
+INTENSITY (ON defaults): Kernel OFF, Report LOW, Note LOW, Paper MEDIUM, Book HIGH; no quotas.
+CONSTRAINTS: Apply spikes only when they sharpen reasoning. No random variation, manufactured emphasis, conspicuous punctuation, invented content, changes to titles or section hierarchy, or violations of REGISTER, AVOID AI TROPES, or scientific integrity. Leave passages unchanged when no useful spike presents itself.
+
 AVOID AI TROPES: manufactured symmetry, repetitive “buys” metaphor, formulaic antithesis, invented misconceptions, imaginary objections, grand compression claims, management-slide slogans, manufactured numbers of lessons, over-polished parallelism, mathematical anthropomorphism, forced economic metaphors, question-staged exposition, tutorial headings, announcements of importance, tour-guide transitions, excessive chapter previews, consultancy vocabulary, moralized precision, theatrical scope disclaimers, repeated caveats, recap inflation, generic admonitions, inflated significance, vague attribution, formulaic filler, decorative participles, mechanical uniformity, throat-clearing, semicolons, em dashes, mechanical anaphora, fake intimacy, boilerplate conclusions, calls-to-action.
 
 EXTERNAL REPORTS:

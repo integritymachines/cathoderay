@@ -1,4 +1,19 @@
-# CATHODE RAY: Class-D prediction pipeline
+# Cathode Ray
+
+**Ambition** Develop a way to model and evaluate intellectual and stylistic registers against explicit criteria.
+
+**State · 2026-12-28** On hold. The D300 pipeline and its inputs remain available for inspection. Its predictions are speculative. They carry no authority to change the register.
+
+## Steps
+
+| Owner | Step | State |
+|---|---|---|
+| A · Architect | Decide whether to resume and define the scope of any new work. | No resumption authorized |
+| Unassigned | Preserve the frozen experiment and its provenance. | Standing constraint during the hold |
+
+[Strategy](strategy.txt) · [D300 record](#class-d-prediction-pipeline) · [Runtime](runtime.md)
+
+## Class-D prediction pipeline
 
 This repository reproduces the complete speculative D300 roll-call experiment:
 
